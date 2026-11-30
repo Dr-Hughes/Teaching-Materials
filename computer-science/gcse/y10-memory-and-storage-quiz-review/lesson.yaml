@@ -1,0 +1,14 @@
+# Metadata for this lesson. See the README at the root of this repo for the fields.
+title: 'Quiz Review: Data Representation'
+subject: Computer Science
+level: GCSE
+year: Y10
+topic: Memory and Storage
+description: Going over a quiz on units, ASCII, sound and binary, with answers on click.
+files:
+- path: y10-quiz-review.pptx
+  label: Lesson slides (PowerPoint)
+  kind: slides
+- path: y10-quiz-review.docx
+  label: Quiz review worksheet (docx)
+  kind: student

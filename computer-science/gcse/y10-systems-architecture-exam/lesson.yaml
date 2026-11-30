@@ -1,0 +1,11 @@
+# Metadata for this lesson. See the README at the root of this repo for the fields.
+title: Systems Architecture and Data Representation Exam
+subject: Computer Science
+level: GCSE
+year: Y10
+topic: Systems Architecture
+description: A 40-mark, 40-minute topic exam covering J277 1.1 and 1.2.4.
+files:
+- path: y10-systems-architecture-exam.docx
+  label: Topic exam (docx)
+  kind: student

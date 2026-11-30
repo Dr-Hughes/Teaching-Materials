@@ -1,0 +1,14 @@
+# Metadata for this lesson. See the README at the root of this repo for the fields.
+title: Network Security and Exam Revision
+subject: Computer Science
+level: A-level
+year: Y12
+topic: Networks
+description: Network security and threats, then improve-the-answer practice on real exam questions.
+files:
+- path: y12-networks-security-and-exam-revision.pptx
+  label: Lesson slides (PowerPoint)
+  kind: slides
+- path: improve-the-answer.docx
+  label: Improve the Answer worksheet (docx)
+  kind: student

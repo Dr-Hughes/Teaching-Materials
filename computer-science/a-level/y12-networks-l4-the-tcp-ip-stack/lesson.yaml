@@ -11,3 +11,9 @@ files:
 - path: l4-the-tcp-ip-stack-and-protocol-layering.docx
   label: Student handout (docx)
   kind: student
+- path: the-tcp-ip-stack-homework.docx
+  label: Homework sheet (docx)
+  kind: student
+- path: the-tcp-ip-stack-homework-answer-key.docx
+  label: Homework answer key (docx)
+  kind: teacher

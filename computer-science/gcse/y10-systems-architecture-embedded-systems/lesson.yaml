@@ -8,3 +8,18 @@ files:
 - path: y10-embedded-systems.pptx
   label: Lesson slides (PowerPoint)
   kind: slides
+- path: y10-embedded-systems-1.pptx
+  label: Lesson 1 slides (PowerPoint)
+  kind: slides
+- path: y10-embedded-systems-2.pptx
+  label: Lesson 2 slides (PowerPoint)
+  kind: slides
+- path: y10-embedded-systems-frayer.pptx
+  label: Frayer model slide (PowerPoint)
+  kind: student
+- path: y10-embedded-systems-frayer-workbook-page.pptx
+  label: Frayer model workbook page (PowerPoint)
+  kind: student
+- path: embedded-systems-questions.docx
+  label: Questions (docx)
+  kind: student

@@ -4,8 +4,7 @@ subject: Computer Science
 level: A-level
 year: Y12–13
 topic: Cryptography
-description: 'A run-length-encoding lesson for ~16 year olds: what encoding means, why we compress, and decoding pictures
-  by hand.'
+description: 'A run-length-encoding lesson for ~16 year olds: what encoding means, why we compress, and decoding pictures by hand.'
 view: /slides/decks/cryptography-problem/
 files:
 - path: cryptography-problem.pptx

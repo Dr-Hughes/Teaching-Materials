@@ -1,0 +1,16 @@
+# Metadata for this lesson. See the README at the root of this repo for the fields.
+title: Binary Addition
+subject: Computer Science
+level: KS3
+year: Y8
+topic: Data Representation
+files:
+- path: y8-binary-addition.pptx
+  label: Lesson slides (PowerPoint)
+  kind: slides
+- path: y8-binary-addition-practice.pptx
+  label: Practice lesson slides (PowerPoint)
+  kind: slides
+- path: binary-addition-practice.docx
+  label: Practice worksheet (docx)
+  kind: student

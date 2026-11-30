@@ -1,0 +1,50 @@
+# Metadata for this lesson. See the README at the root of this repo for the fields.
+title: Network Case Studies
+subject: Computer Science
+level: A-level
+year: Y12
+topic: Networks
+description: Six real network incidents as case files. Pupils research one, explain it with A level keywords, answer an exam question on it and share it in two minutes.
+files:
+- path: y12-networks-l2-case-studies.pptx
+  label: Lesson slides (PowerPoint)
+  kind: slides
+- path: l2-case-study-research-and-share.docx
+  label: Student handout (docx)
+  kind: student
+- path: case-file-01-freezer-hack.docx
+  label: 'Case file 1: Freezer Hack (docx)'
+  kind: student
+- path: case-file-02-facebook-outage.docx
+  label: 'Case file 2: Facebook Outage (docx)'
+  kind: student
+- path: case-file-03-dyn-dns-attack.docx
+  label: 'Case file 3: Dyn DNS Attack (docx)'
+  kind: student
+- path: case-file-04-console-christmas.docx
+  label: 'Case file 4: Console Christmas (docx)'
+  kind: student
+- path: case-file-05-estonia-2007.docx
+  label: 'Case file 5: Estonia 2007 (docx)'
+  kind: student
+- path: case-file-06-undersea-cables.docx
+  label: 'Case file 6: Undersea Cables (docx)'
+  kind: student
+- path: case-file-01-freezer-hack-completed.docx
+  label: Case file 1, completed copy (docx)
+  kind: teacher
+- path: case-file-02-facebook-outage-completed.docx
+  label: Case file 2, completed copy (docx)
+  kind: teacher
+- path: case-file-03-dyn-dns-attack-completed.docx
+  label: Case file 3, completed copy (docx)
+  kind: teacher
+- path: case-file-04-console-christmas-completed.docx
+  label: Case file 4, completed copy (docx)
+  kind: teacher
+- path: case-file-05-estonia-2007-completed.docx
+  label: Case file 5, completed copy (docx)
+  kind: teacher
+- path: case-file-06-undersea-cables-completed.docx
+  label: Case file 6, completed copy (docx)
+  kind: teacher

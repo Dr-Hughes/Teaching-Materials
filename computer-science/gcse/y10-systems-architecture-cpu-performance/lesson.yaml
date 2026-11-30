@@ -8,3 +8,18 @@ files:
 - path: y10-cpu-performance.pptx
   label: Lesson slides (PowerPoint)
   kind: slides
+- path: y10-cpu-performance-1-laptop-task.pptx
+  label: 'Lesson 1 slides: laptop task (PowerPoint)'
+  kind: slides
+- path: y10-cpu-performance-laptop-task-workbook-page.pptx
+  label: Laptop task workbook page (PowerPoint)
+  kind: student
+- path: y10-cpu-performance-2-whiteboard-and-exam-anatomy.pptx
+  label: 'Lesson 2 slides: whiteboard and exam anatomy (PowerPoint)'
+  kind: slides
+- path: y10-cpu-performance-3-cache-and-combining-factors.pptx
+  label: 'Lesson 3 slides: cache and combining factors (PowerPoint)'
+  kind: slides
+- path: cpu-performance-exam-questions.docx
+  label: Exam questions (docx)
+  kind: student

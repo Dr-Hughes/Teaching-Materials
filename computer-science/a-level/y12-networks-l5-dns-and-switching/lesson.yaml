@@ -11,3 +11,9 @@ files:
 - path: l5-dns-routing-and-packet-and-circuit-switching.docx
   label: Student handout (docx)
   kind: student
+- path: y12-networks-dns-and-routing.pptx
+  label: DNS and routing slides, shorter version (PowerPoint)
+  kind: slides
+- path: y12-networks-frayer.pptx
+  label: Frayer model slide (PowerPoint)
+  kind: student

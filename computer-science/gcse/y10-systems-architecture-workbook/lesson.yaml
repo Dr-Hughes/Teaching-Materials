@@ -1,0 +1,11 @@
+# Metadata for this lesson. See the README at the root of this repo for the fields.
+title: Systems Architecture Workbook
+subject: Computer Science
+level: GCSE
+year: Y10
+topic: Systems Architecture
+description: The workbook pages for the Systems Architecture lessons in one file.
+files:
+- path: y10-computer-science-workbook.pptx
+  label: Workbook (PowerPoint)
+  kind: student

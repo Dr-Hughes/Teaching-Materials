@@ -20,3 +20,6 @@ files:
 - path: exam-marker-training-teacher-copy.docx
   label: Exam Marker Training, teacher copy (docx)
   kind: teacher
+- path: key-terms.docx
+  label: Key terms sheet (docx)
+  kind: student

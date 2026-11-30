@@ -1,0 +1,10 @@
+# Metadata for this lesson. See the README at the root of this repo for the fields.
+title: What is AI?
+subject: Computer Science
+level: KS3
+year: Y9
+topic: Artificial Intelligence
+files:
+- path: what-is-ai.docx
+  label: Worksheet (docx)
+  kind: student

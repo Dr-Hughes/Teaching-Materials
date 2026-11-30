@@ -1,0 +1,17 @@
+# Metadata for this lesson. See the README at the root of this repo for the fields.
+title: Circuit Switching and Exam Questions
+subject: Computer Science
+level: A-level
+year: Y12
+topic: Networks
+description: 'Circuit switching against packet switching, the main protocols, and exam technique: read the command word, the context and the marks first.'
+files:
+- path: y12-networks-circuit-switching-and-exam-questions.pptx
+  label: Lesson slides (PowerPoint)
+  kind: slides
+- path: circuit-switching-protocols-and-exam-questions.docx
+  label: Student handout (docx)
+  kind: student
+- path: circuit-switching-protocols-and-exam-questions-answer-key.docx
+  label: Answer key (docx)
+  kind: teacher

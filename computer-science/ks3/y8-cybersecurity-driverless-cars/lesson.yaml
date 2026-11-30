@@ -1,0 +1,14 @@
+# Metadata for this lesson. See the README at the root of this repo for the fields.
+title: Driverless Cars
+subject: Computer Science
+level: KS3
+year: Y8
+topic: Cybersecurity
+description: How driverless cars sense the road, how they could be attacked, and how they can be protected.
+files:
+- path: y8-driverless-cars.pptx
+  label: Lesson slides (PowerPoint)
+  kind: slides
+- path: worksheet.pdf
+  label: Worksheet (PDF)
+  kind: student

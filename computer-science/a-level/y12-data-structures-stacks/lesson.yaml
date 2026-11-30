@@ -1,0 +1,11 @@
+# Metadata for this lesson. See the README at the root of this repo for the fields.
+title: Stacks
+subject: Computer Science
+level: A-level
+year: Y12
+topic: Data Structures
+description: What a stack is, push and pop, and where stacks are used.
+files:
+- path: y12-stacks.pptx
+  label: Lesson slides (PowerPoint)
+  kind: slides

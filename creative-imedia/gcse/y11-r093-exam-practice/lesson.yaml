@@ -1,0 +1,13 @@
+# Metadata for this lesson. See the README at the root of this repo for the fields.
+title: R093 Exam Practice
+subject: Creative iMedia
+level: GCSE
+year: Y11
+topic: R093 Media Industry
+files:
+- path: y11-r093-exam-practice.pptx
+  label: Lesson slides (PowerPoint)
+  kind: slides
+- path: y11-r093-exam-practice.docx
+  label: Exam practice paper (docx)
+  kind: student
